@@ -3,4 +3,4 @@
 <p>Emberek tudnak felkeresni és találni étermeket. Megtekinthetik a menüt és az éterem értékeléseit.</p>
 <p>Használok feltudnak keresni szpecifikus étermeket, meg szűrni is tudják őket</p></article>
 
-<a https://www.figma.com/design/8VQurU723LqrYFY1sIPX31/Féléves-projeckt?node-id=0-1&p=f&t=iM3EUW382m3OAY1m-0>
+<a href: "https://www.figma.com/design/8VQurU723LqrYFY1sIPX31/Féléves-projeckt?node-id=0-1&p=f&t=iM3EUW382m3OAY1m-0" Figma design>
